@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36602.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "arrayProcess", "arrayProcess\arrayProcess.csproj", "{99BA5348-4B6D-415A-AB62-46B30239D399}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99BA5348-4B6D-415A-AB62-46B30239D399}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99BA5348-4B6D-415A-AB62-46B30239D399}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99BA5348-4B6D-415A-AB62-46B30239D399}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99BA5348-4B6D-415A-AB62-46B30239D399}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74B15773-DC22-47D5-9132-AD1BBE54C82A}
+	EndGlobalSection
+EndGlobal
